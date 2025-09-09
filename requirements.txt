@@ -1,0 +1,2 @@
+python-telegram-bot[all]==20.8
+wakepy==0.9.0
